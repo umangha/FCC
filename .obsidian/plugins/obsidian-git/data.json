@@ -1,6 +1,6 @@
 {
   "commitMessage": "Msg : \n{{date}}",
-  "autoCommitMessage": " Commit: {{date}}\nChanges : {{numFiles}} ",
+  "autoCommitMessage": "Commit: {{date}}\nChanges : {{numFiles}} ",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
   "autoSaveInterval": 1440,
@@ -23,7 +23,7 @@
   "rebaseAutoStash": "enabled",
   "mergeStrategy": "none",
   "customMessageOnAutoBackup": false,
-  "autoBackupAfterFileChange": false,
+  "autoBackupAfterFileChange": true,
   "treeStructure": false,
   "gitServerPasswordSecret": "",
   "refreshSourceControl": true,
