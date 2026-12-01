@@ -1,0 +1,9 @@
+{
+  "strictLineBreaks": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "Img",
+  "useMarkdownLinks": true,
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "newLinkFormat": "relative"
+}

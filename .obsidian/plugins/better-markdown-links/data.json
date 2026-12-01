@@ -1,0 +1,29 @@
+{
+  "excludeLinkTargetPaths": [],
+  "excludePaths": [
+    "/.+\\.excalidraw\\.md$/",
+    "/.+\\.tldraw\\.md$/"
+  ],
+  "includePaths": [],
+  "isAdvancedRenameAndDeleteHandlerSuggestionDeclined": true,
+  "linkConversionMode": "OnSaveCommand",
+  "linkPathStyleMode": "RelativePathToTheSource",
+  "linkStyleMode": "Markdown",
+  "proposedShouldHandleRenames": null,
+  "shouldAllowEmptyEmbedAlias": true,
+  "shouldAppendFileNameWhenDemotingEmbeds": true,
+  "shouldCommitBulkOperations": false,
+  "shouldConvertFrontmatterWikilinksToMarkdown": true,
+  "shouldCreateMissingNotes": false,
+  "shouldIncludeAttachmentExtensionToEmbedAlias": true,
+  "shouldNormalizeFileLinks": true,
+  "shouldPreviewBulkConversions": true,
+  "shouldResolveGitHubHeadingAnchors": true,
+  "shouldResolveLinksStrictly": true,
+  "shouldResolveLinksViaAliases": false,
+  "shouldTreatFrontmatterMarkdownLinksAsLinksInBases": true,
+  "shouldUseAngleBrackets": true,
+  "shouldUseGitHubHeadingAnchors": true,
+  "shouldUseLeadingDotForRelativePaths": true,
+  "shouldUseLeadingSlashForAbsolutePaths": true
+}

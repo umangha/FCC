@@ -1,0 +1,52 @@
+{
+  "cascadeColors": true,
+  "colorBackground": true,
+  "palette": [
+    {
+      "id": "O4FZpBjod_7dzqJ7lTdZO",
+      "name": "GREEN",
+      "value": "#094d00"
+    },
+    {
+      "id": "pWnJVL-RIK2cnqpo0moSY",
+      "name": "ORANGE",
+      "value": "#ff7b00"
+    },
+    {
+      "id": "OU8cq-rkYUyXYcQZ_XGvn",
+      "name": "PINK",
+      "value": "#ff00d0"
+    },
+    {
+      "id": "5XE92S8cz_MU8MEvqU5e3",
+      "name": "BLUE",
+      "value": "#002d75"
+    },
+    {
+      "id": "F04vyMvCAlg1CIg6l_UEP",
+      "name": "LIGHT GREEN",
+      "value": "#44ff00"
+    },
+    {
+      "id": "rMGsRBI11mvxxfkmosp7z",
+      "name": "LIGHT BLUE",
+      "value": "#00d8f5"
+    },
+    {
+      "id": "ogi_jzK0yI9wgiqcYxO1R",
+      "name": "YELLOW",
+      "value": "#fbff05"
+    },
+    {
+      "id": "EqnxpNqFIMbew5inZQHJy",
+      "name": "RED",
+      "value": "#d60000"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "FS",
+      "color": "O4FZpBjod_7dzqJ7lTdZO"
+    }
+  ]
+}
