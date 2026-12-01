@@ -242,5 +242,46 @@
       ],
       "key": "S"
     }
+  ],
+  "obsidian-editor-shortcuts:deleteLine": [],
+  "editor:open-link-in-new-leaf": [],
+  "obsidian-editor-shortcuts:selectWordOrNextOccurrence": [],
+  "editor:toggle-checklist-status": [],
+  "obsidian-link-converter:convert-wikis-to-md-in-active-file": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "K"
+    }
+  ],
+  "obsidian-editor-shortcuts:selectAllOccurrences": [],
+  "better-markdown-links:convert-links-to-markdown-in-current-folder": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "L"
+    }
+  ],
+  "better-markdown-links:convert-links-to-markdown-in-entire-vault": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "V"
+    }
+  ],
+  "better-markdown-links:convert-links-to-markdown-in-current-file": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "K"
+    }
   ]
 }
